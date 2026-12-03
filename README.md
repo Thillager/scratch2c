@@ -20,7 +20,7 @@ A working alternative of the scratchnative program. If you've built something in
 
 ```bash
 # Clone and sync
-git clone https://github.com/scratch2c/scratch2c.git
+git clone https://github.com/cipherat/scratch2c.git
 cd scratch2c
 uv sync
 
